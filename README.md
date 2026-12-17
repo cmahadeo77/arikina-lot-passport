@@ -14,3 +14,15 @@ sui client call --package $PKG --module passport --function attach_document --ar
 sui client call --package $PKG --module passport --function admin_checkpoint --args $CAP $LOT "Exported" "Mumbai" "<note>" 0x6
 sui client call --package $PKG --module passport --function issue_handler --args $CAP "<partner>" "freight" <their address>
 ```
+
+## Status (December 2026)
+- **Live on testnet:** organic castor oil lot `SUN/O/26E189` is on-chain with its COA SHA-256 fingerprint and three chain-of-custody steps taken from the COA.
+- **Verification page:** builds from a chain snapshot and checks a dropped COA file against the on-chain hash.
+
+## Roadmap
+- Add the current essential oil lots (cinnamon bark, eucalyptus, peppermint) as they ship.
+- Issue `HandlerCap`s to a freight partner so custody steps are written at the source.
+- Link each lot passport from the matching product and ingredient spotlight pages on arikina.com.
+- Review the contract before any mainnet deployment.
+
+Privacy note: supplier names and commercial terms stay off-chain, because the chain is public.
